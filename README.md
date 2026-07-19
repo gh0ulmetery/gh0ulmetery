@@ -4,8 +4,8 @@
   
   
    <p align="center">
-        w2i †
+         𝚠2𝚒 †
 
    <p align="center">
-     c+h freely.  ` megumi lovers PLS int `
+      𝖈+𝖍 𝖋𝖗𝖊𝖊𝖑𝖞.  ` #1𝗆𝖾𝗀𝗎𝗆𝗂𝗅𝗈𝗏𝖾𝗋 `
   </p>

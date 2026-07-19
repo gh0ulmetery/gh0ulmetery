@@ -1,7 +1,11 @@
-## Hi there 👋
+<img width="746" height="716" alt="1000024871" src="https://github.com/user-attachments/assets/a3f74086-decc-4a70-87d7-7a96f2d36747" />
 
-<!--
-**gh0ulmetery/gh0ulmetery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+<!-- 
+**gh0ulmetery/g**hayden**
+            ***5teen , bi
+            bigender ,   
+            (she/he)***h0ulmetery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
